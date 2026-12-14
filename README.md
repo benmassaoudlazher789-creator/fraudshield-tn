@@ -1,7 +1,6 @@
 # FraudShield TN
 
-**FraudShield TN** est une plateforme de détection de fraude bancaire **en temps réel**, conçue pour
-une banque tunisienne fictive. Chaque paiement saisi par un client suit ce parcours :
+**FraudShield TN** est une plateforme de détection de fraude financière **en temps réel**, conçue pour un établissement financier tunisien fictif. Chaque paiement saisi par un client suit ce parcours :
 
 1. Il est publié dans **Kafka**.
 2. Il est scoré par un modèle **XGBoost** dans un job **Spark Structured Streaming**, avec des
